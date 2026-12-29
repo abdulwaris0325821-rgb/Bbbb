@@ -1,0 +1,6 @@
+{
+  "name": "Burhan Computer Academy",
+  "description": "Complete academy management system featuring public website, student portal, attendance, fee tracking, QR ID cards, certificates, results, timetable, teachers, finance, WhatsApp broadcasts, multilingual EN/UR/PS support, dark mode, and downloadable Google Apps Script + Sheets export ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
